@@ -62,7 +62,8 @@ export default class OverlayDialog {
     this.buttonClose = document.createElement('button');
     this.buttonClose.classList.add('h5p-gamifier-overlay-dialog-button-close');
     this.buttonClose.setAttribute(
-      'aria-label', this.params.dictionary.get('a11y.close'),
+      'aria-label',
+      this.params.dictionary.get('a11y.close'),
     );
     this.buttonClose.addEventListener('click', () => {
       this.callbacks.onClosed();
@@ -114,7 +115,8 @@ export default class OverlayDialog {
       const animate = params.animate ?? this.params.animate ?? true;
       if (animate) {
         this.contentContainer.addEventListener(
-          'animationend', this.handleOpenAnimationEnded,
+          'animationend',
+          this.handleOpenAnimationEnded,
         );
       }
       else {
@@ -243,7 +245,8 @@ export default class OverlayDialog {
    */
   handleOpenAnimationEnded() {
     this.contentContainer.removeEventListener(
-      'animationend', this.handleOpenAnimationEnded,
+      'animationend',
+      this.handleOpenAnimationEnded,
     );
 
     this.callbacks.onOpenAnimationEnded();
@@ -254,7 +257,8 @@ export default class OverlayDialog {
    */
   handleCloseAnimationEnded() {
     this.contentContainer.removeEventListener(
-      'animationend', this.handleCloseAnimationEnded,
+      'animationend',
+      this.handleCloseAnimationEnded,
     );
 
     this.contentContainer.classList.add('transparent');

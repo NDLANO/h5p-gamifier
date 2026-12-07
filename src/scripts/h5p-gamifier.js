@@ -129,7 +129,8 @@ export default class Gamifier extends H5P.EventDispatcher {
     }
 
     Util.callOnceVisible(
-      this.dom, () => {
+      this.dom,
+      () => {
         this.trigger('resize');
 
         if (showTitleScreen) {
@@ -219,7 +220,11 @@ export default class Gamifier extends H5P.EventDispatcher {
 
     const xAPIEvent = this.createXAPIEvent('completed');
     xAPIEvent.setScoredResult(
-      score, maxScore, this, true, maxScore > 0 ? score >= maxScore : undefined
+      score,
+      maxScore,
+      this,
+      true,
+      maxScore > 0 ? score >= maxScore : undefined
     );
     this.trigger(xAPIEvent);
   }

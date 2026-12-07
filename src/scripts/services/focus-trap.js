@@ -138,7 +138,9 @@ export default class FocusTrap {
     this.updateFocusableElements();
 
     this.params.trapElement.addEventListener(
-      'keydown', this.handleKeydownEvent, true,
+      'keydown',
+      this.handleKeydownEvent,
+      true,
     );
 
     // Workaround for H5P.Video that may use iframes inside content type instance

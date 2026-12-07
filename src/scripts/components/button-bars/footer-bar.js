@@ -118,7 +118,8 @@ export default class FooterBar {
    */
   setAnnouncerText(html) {
     this.roundAnnouncer.innerHTML = DOMPurify.sanitize(
-      html, { USE_PROFILES: { html: true } }
+      html,
+      { USE_PROFILES: { html: true } }
     );
   }
 
@@ -147,7 +148,8 @@ export default class FooterBar {
   handleKeydown(event) {
     if (event.code === 'ArrowLeft' || event.code === 'ArrowUp') {
       if (
-        this.currentTabbableButton === 'right') {
+        this.currentTabbableButton === 'right'
+      ) {
         this.setButtonTabbable('left');
       }
       else {

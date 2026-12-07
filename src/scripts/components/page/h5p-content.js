@@ -100,12 +100,16 @@ export default class H5PContent {
 
     // Resize parent when children resize
     this.bubbleUp(
-      this.instance, 'resize', this.params.globals.get('mainInstance')
+      this.instance,
+      'resize',
+      this.params.globals.get('mainInstance')
     );
 
     // Resize children to fit inside parent
     this.bubbleDown(
-      this.params.globals.get('mainInstance'), 'resize', [this.instance]
+      this.params.globals.get('mainInstance'),
+      'resize',
+      [this.instance]
     );
 
     this.isTaskState = isInstanceTask(this.instance);
