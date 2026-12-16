@@ -58,7 +58,7 @@
           "fields": [
             {
               "label": "Go previous/next content",
-              "description": "Sound played when navigating to the previous or next content."
+              "description": "Will be played when navigating to the previous or next content."
             },
             {
               "label": "Correct answer",

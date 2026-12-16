@@ -1,0 +1,289 @@
+{
+  "semantics": [
+    {
+      "label": "Titelbildschirm",
+      "fields": [
+        {
+          "label": "Titelbildschirm anzeigen",
+          "description": "Wenn aktiviert, wird vor den Inhalten ein Titelbildschirm angezeigt."
+        },
+        {
+          "label": "Titel",
+          "description": "Wenn leer gelassen, wird der Titel dieses Inhalts verwendet."
+        },
+        {
+          "label": "Einleitung"
+        },
+        {
+          "label": "Bild"
+        },
+        {
+          "label": "Alternativtext für das Bild",
+          "description": "Beschreibe, was auf dem Bild zu sehen ist. Der Text wird von Vorlesewerkzeugen vorgelesen, die sehbeinträchtigte Menschen benötigen."
+        }
+      ]
+    },
+    {
+      "label": "Inhaltsliste",
+      "widgets": [
+        {
+          "label": "Standard"
+        }
+      ],
+      "entity": "Inhalt",
+      "field": {
+        "fields": [
+          {
+            "label": "Inhalt"
+          },
+          {
+            "label": "Versuche",
+            "description": "Anzahl der Versuche, die eine Person hat, um den Inhalt zu bearbeiten."
+          },
+          {
+            "label": "Zeitlimit",
+            "description": "Optionales Zeitlimit in Sekunden. Wenn diese Zeit überschritten wird, kann die Aufgabe nicht mehr bearbeitet werden."
+          }
+        ]
+      }
+    },
+    {
+      "label": "Audioeinstellungen",
+      "fields": [
+        {
+          "label": "Hintergrundmusik"
+        },
+        {
+          "label": "Ereignisgeräusche",
+          "fields": [
+            {
+              "label": "Zum vorherigen/nächsten Inhalt navigieren",
+              "description": "Wird abgespielt, wenn zum vorherigen oder nächsten Inhalt gewechselt wird."
+            },
+            {
+              "label": "Richtige Antwort",
+              "description": "Wird abgespielt, wenn richtig geantwortet wird."
+            },
+            {
+              "label": "Falsche Antwort",
+              "description": "Wird abgespielt, wenn falsch geantwortet wird."
+            },
+            {
+              "label": "Leben verloren",
+              "description": "Wird abgespielt, wenn ein Leben verloren geht."
+            },
+            {
+              "label": "Versuche überschritten",
+              "description": "Wird abgespielt, wenn die maximale Anzahl an Versuchen für eine Aufgabe überschritten wird."
+            },
+            {
+              "label": "Globale Zeitwarnung",
+              "description": "Geräusch, das abgespielt wird, wenn die globale Zeit fast abgelaufen ist."
+            },
+            {
+              "label": "Zeit abgelaufen",
+              "description": "Geräusch, das abgespielt wird, wenn die Zeit für eine Aufgabe abgelaufen ist."
+            },
+            {
+              "label": "Gesamtzeit abgelaufen",
+              "description": "Geräusch, das abgespielt wird, wenn die Zeit für alle Aufgaben abgelaufen ist."
+            },
+            {
+              "label": "Dialog geöffnet",
+              "description": "Geräusch, das abgespielt wird, wenn ein Dialog geöffnet wird."
+            },
+            {
+              "label": "Dialog geschlossen",
+              "description": "Geräusch, das abgespielt wird, wenn ein Dialog geschlossen wird."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Visuelle Einstellungen",
+      "fields": [
+        {
+          "label": "Elemente animieren",
+          "description": "Aktiviert Animationen für verschiedene Elemente. Der ausdrückliche Wunsch nach reduzierter Bewegung (z. B. über Browsereinstellungen) wird unabhängig von dieser Einstellung automatisch beachtet."
+        },
+        {
+          "label": "Platzhalter"
+        }
+      ]
+    },
+    {
+      "label": "Verhaltenseinstellungen",
+      "fields": [
+        {
+          "label": "Globales Zeitlimit",
+          "description": "Optionales globales Zeitlimit in Sekunden. Wenn diese Zeit überschritten wird, können keine Aufgaben mehr bearbeitet werden."
+        },
+        {
+          "label": "Globale Zeitwarnung",
+          "description": "Optionale Zeit in Sekunden vor Ablauf der globalen Zeit, um eine Warnung anzuzeigen."
+        },
+        {
+          "label": "Durch Inhalte zyklisieren",
+          "description": "Nach dem letzten Inhalt wieder zum ersten Inhalt zurück und umgekehrt."
+        },
+        {
+          "label": "Aktuelle Seite in Symbolleiste anzeigen"
+        },
+        {
+          "label": "Inhaltstitel in Symbolleiste anzeigen"
+        },
+        {
+          "label": "\"Wiederholen\"-Button aktivieren",
+          "description": "Wenn aktiviert, können alle Inhalte auf dem Ergebnisscreen zurückgesetzt werden."
+        },
+        {
+          "label": "\"Lösungen anzeigen\"-Button aktivieren",
+          "description": "Wenn aktiviert, können die Lösungen aller Inhalte vom Ergebnisscreen aus angezeigt werden."
+        }
+      ]
+    },
+    {
+      "label": "Bedienoberfläche",
+      "fields": [
+        {
+          "label": "Seitenansage",
+          "default": "@current / @total",
+          "description": "@current und @total sind Platzhalter und werden durch die jeweiligen Werte ersetzt."
+        },
+        {
+          "label": "Inhalt ohne Titel",
+          "default": "Ohne Titel"
+        },
+        {
+          "label": "Button für vorherigen Inhalt",
+          "default": "Zurück"
+        },
+        {
+          "label": "Button für nächsten Inhalt",
+          "default": "Vor"
+        },
+        {
+          "label": "Zeit für Aufgabe abgelaufen",
+          "default": "Die Zeit für diese Aufgabe ist abgelaufen!"
+        },
+        {
+          "label": "Globale Zeit abgelaufen",
+          "default": "Die Zeit für diesen Inhalt ist abgelaufen!"
+        },
+        {
+          "label": "Versuche für Aufgabe überschritten",
+          "default": "Du hast die maximale Anzahl an Versuchen für diese Aufgabe überschritten."
+        },
+        {
+          "label": "Einstellungen",
+          "default": "Einstellungen"
+        },
+        {
+          "label": "Lautstärke der Musik",
+          "default": "Lautstärke der Musik"
+        },
+        {
+          "label": "Lautstärke der Soundeffekte",
+          "default": "Lautstärke der Soundeffekte"
+        },
+        {
+          "label": "Start-Button",
+          "default": "Start"
+        },
+        {
+          "label": "Ergebnisüberschrift",
+          "default": "Deine Ergebnisse"
+        },
+        {
+          "label": "Punkte",
+          "default": "@score von @total Punkten",
+          "description": "@score und @total sind Platzhalter und werden durch die jeweiligen Werte ersetzt."
+        },
+        {
+          "label": "Angesehene Inhalte (wenn es keine Aufgaben gibt)",
+          "default": "@viewed von @total Inhalten angesehen",
+          "description": "@viewed und @total sind Platzhalter und werden durch die jeweiligen Werte ersetzt."
+        },
+        {
+          "label": "Spaltenüberschrift Inhalt",
+          "default": "Inhalt"
+        },
+        {
+          "label": "Spaltenüberschrift Punkte",
+          "default": "Punkte"
+        },
+        {
+          "label": "Inhalt angesehen",
+          "default": "Angesehen"
+        },
+        {
+          "label": "Inhalt nicht angesehen",
+          "default": "Nicht angesehen"
+        },
+        {
+          "label": "Button für Lösungen anzeigen",
+          "default": "Lösungen anzeigen"
+        },
+        {
+          "label": "Wiederholen-Button",
+          "default": "Wiederholen"
+        }
+      ]
+    },
+    {
+      "label": "Barrierefreiheitstexte",
+      "fields": [
+        {
+          "label": "Punkte",
+          "default": "Deine Punkte"
+        },
+        {
+          "label": "Vorheriger Inhalt",
+          "default": "Zum vorherigen Inhalt gehen."
+        },
+        {
+          "label": "Nächster Inhalt",
+          "default": "Zum nächsten Inhalt gehen."
+        },
+        {
+          "label": "Zur Seite gewechselt",
+          "default": "Zur Seite @current von @total gewechselt.",
+          "description": "@current und @total sind Platzhalter und werden durch die jeweiligen Werte ersetzt."
+        },
+        {
+          "label": "Obere Navigation",
+          "default": "Obere Navigationsleiste"
+        },
+        {
+          "label": "Untere Navigation",
+          "default": "Untere Navigationsleiste"
+        },
+        {
+          "label": "Audio stummschalten",
+          "default": "Audio stummschalten"
+        },
+        {
+          "label": "Audio wieder einschalten",
+          "default": "Audio wieder einschalten"
+        },
+        {
+          "label": "Einstellungen",
+          "default": "Einstellungen öffnen"
+        },
+        {
+          "label": "Beenden",
+          "default": "Beenden und Ergebnisse anzeigen"
+        },
+        {
+          "label": "Vollbild starten",
+          "default": "Vollbildmodus starten"
+        },
+        {
+          "label": "Vollbild beenden",
+          "default": "Vollbildmodus beenden"
+        }
+      ]
+    }
+  ]
+}
